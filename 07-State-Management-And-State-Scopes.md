@@ -1,6 +1,5 @@
 # 07 — Google ADK State Management & State Scopes
 
-> **Source:** [Google ADK State Management: State & State Scopes Explained | CampusX](https://www.youtube.com/watch?v=4DvpuT217GA) (1:00:23)
 > **Scope:** Reading/writing `session.state` via `ToolContext`, `output_key`, `{var?}` instruction templating, and the 4 ADK State Scopes (Session, `user:`, `app:`, `temp:`).
 
 ---
@@ -36,8 +35,8 @@ def get_fee(tool_context: ToolContext) -> dict:
 root_agent = Agent(
     model="gemini-3.5-flash",
     name="state_agent",
-    description="A helpful assistant for CampusX students.",
-    instruction="""You are the CampusX assistant.
+    description="A helpful assistant for students.",
+    instruction="""You are the assistant.
 The student's name is {student_name?}.
 Explanation level: {mode?}
 When the student chooses a course, call save_course_choice.

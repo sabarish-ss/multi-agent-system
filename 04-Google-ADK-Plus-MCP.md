@@ -1,6 +1,5 @@
 # 04 — Google ADK + MCP (Model Context Protocol)
 
-> **Source:** [Google ADK + MCP: Connect Any Tool to Your AI Agents | CampusX](https://www.youtube.com/watch?v=XDFit6a2Inw) (1:00+)
 > **Scope:** Connecting ADK agents to local & remote MCP servers via `McpToolset`, `StdioConnectionParams`, `StreamableHTTPConnectionParams`, tool filtering, and human-in-the-loop confirmation (`require_confirmation`).
 
 ---

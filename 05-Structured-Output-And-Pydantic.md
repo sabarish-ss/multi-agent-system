@@ -1,6 +1,5 @@
 # 05 — Structured Output in Google ADK (with Pydantic)
 
-> **Source:** [Structured Output in Google ADK (with Pydantic & Mini Project) | CampusX](https://www.youtube.com/watch?v=YbVAjwAMHfI) (35:48)
 > **Scope:** Why regex and prompt-only JSON fail, enforcing schemas with Pydantic (`output_schema`), persisting structured output into state (`output_key`), and the Ticket Classifier mini-project.
 
 ---
@@ -40,8 +39,8 @@ class Ticket(BaseModel):
 root_agent = Agent(
     name="ticket_classifier",
     model="gemini-3.5-flash",
-    description="Classifies CampusX support messages into tickets.",
-    instruction="""You classify support messages sent by CampusX students.
+    description="Classifies support messages into tickets.",
+    instruction="""You classify support messages sent by students.
 Read the message and fill in the ticket.
 Be conservative: if money, anger or confusion is involved, set needs_human to true.""",
     output_schema=Ticket,

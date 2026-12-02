@@ -1,6 +1,5 @@
 # 01 — Google ADK & Multi-Agent System Foundations
 
-> **Source:** [Google ADK Masterclass: The LangGraph Alternative You Need to Know | CampusX (Nitish Singh)](https://www.youtube.com/watch?v=d2VELpoPQzY) (45:59)
 > **Scope:** Agent anatomy, Multi-Agent Systems (MAS), 5 core MAS patterns, why frameworks exist, framework landscape, and Google ADK v2 + ecosystem.
 
 ---

@@ -1,7 +1,5 @@
 # Multi-Agent System Design — Google ADK Masterclass Index
 
-> **Playlist:** [Google ADK Masterclass (CampusX / Nitish Singh)](https://youtube.com/playlist?list=PLC9glLK7aJd4)
-> **Official Codebase:** [campusx-official/google-adk-course](https://github.com/campusx-official/google-adk-course)
 
 ## Study Notes
 

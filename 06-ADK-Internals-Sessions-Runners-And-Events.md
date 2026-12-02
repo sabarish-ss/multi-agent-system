@@ -1,6 +1,5 @@
 # 06 — Google ADK Internals: Sessions, Runners & Event-Driven Architecture
 
-> **Source:** [Google ADK Internals: Sessions, Runners & Event-Driven Architecture | CampusX](https://www.youtube.com/watch?v=Z1F5pw2GwLA) (1:04:07)
 > **Scope:** How `adk web` works under the hood—`SessionService`, `Session`, `Runner`, and the `Event` loop when running ADK programmatically in Python scripts.
 
 ---
@@ -35,7 +34,7 @@ from session_agent.agent import root_agent
 load_dotenv("session_agent/.env")  # Required in scripts (adk web does this automatically)
 
 APP_NAME = "session_agent"
-USER_ID = "nitish"
+USER_ID = "User"
 
 session_service = InMemorySessionService()
 runner = Runner(agent=root_agent, app_name=APP_NAME, session_service=session_service)
@@ -51,8 +50,8 @@ def ask(session_id: str, text: str):
 
 # Demo: Conversation 1 remembers; Conversation 2 is isolated
 chat_1 = create_session()
-ask(chat_1.id, "Hi, my name is Nitish")
-ask(chat_1.id, "What is my name?")  # -> Nitish
+ask(chat_1.id, "Hi, my name is User")
+ask(chat_1.id, "What is my name?")  # -> User
 
 chat_2 = create_session()
 ask(chat_2.id, "What is my name?")  # -> Doesn't know

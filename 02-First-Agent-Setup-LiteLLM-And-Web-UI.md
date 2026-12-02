@@ -1,6 +1,5 @@
 # 02 — First Google ADK Agent: Setup, LiteLLM & Web UI
 
-> **Source:** [Build Your First Google ADK Agent: Setup, LiteLLM Swapping & Web UI | CampusX](https://www.youtube.com/watch?v=gFA9fKOOqhc) (27:31)
 > **Scope:** Project scaffolding (`adk create`), running agents (CLI, Web UI, FastAPI server), model swapping via LiteLLM, and model configuration.
 
 ---
@@ -22,7 +21,7 @@ adk --version   # Verify v2.x
 
 ### Scaffold Your First Agent
 ```bash
-adk create campusx_bot
+adk create _bot
 ```
 The CLI prompts for:
 1. **Model:** e.g. `gemini-2.5-flash` / `gemini-3.5-flash`
@@ -31,7 +30,7 @@ The CLI prompts for:
 
 Generated structure:
 ```text
-campusx_bot/
+_bot/
 ├── __init__.py   # Marks folder as a Python package (from . import agent)
 ├── .env          # GOOGLE_API_KEY=...
 └── agent.py      # Defines root_agent
@@ -56,7 +55,7 @@ root_agent = Agent(
 
 | Mode | Command | What It Gives You |
 | :--- | :--- | :--- |
-| **1. Terminal CLI** | `adk run campusx_bot` | Interactive chat directly in the terminal. |
+| **1. Terminal CLI** | `adk run _bot` | Interactive chat directly in the terminal. |
 | **2. Developer Web UI** | `adk web` | Local web UI (`http://127.0.0.1:8000`) with **multi-session chat**, **event inspector**, **token metadata**, **execution traces**, **state/artifact viewer**, and **evals**—zero custom code. |
 | **3. FastAPI Server** | `adk api_server --port 8003` | Production-ready REST API with auto-generated Swagger docs at `/docs`. |
 

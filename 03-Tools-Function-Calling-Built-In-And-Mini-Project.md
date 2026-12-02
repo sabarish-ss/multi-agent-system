@@ -1,7 +1,6 @@
 # 03 — Google ADK Tools: Function Calling, Built-In Tools & Mini Project
 
-> **Source:** [Google ADK Tools Masterclass: Function Calling, Built-In Tools & Mini Project | CampusX](https://www.youtube.com/watch?v=CeeDMWuqe7s) (1:06:43)
-> **Scope:** Custom Python function tools, docstring/type-hint contracts, built-in tools (`google_search`, `BuiltInCodeExecutor`), wrapping LangChain tools (`LangchainTool`), and the CampusX Refund Agent mini-project.
+> **Scope:** Custom Python function tools, docstring/type-hint contracts, built-in tools (`google_search`, `BuiltInCodeExecutor`), wrapping LangChain tools (`LangchainTool`), and the Refund Agent mini-project.
 
 ---
 
@@ -93,7 +92,7 @@ root_agent = Agent(
 
 ---
 
-## 3. Mini Project: CampusX Refund Agent (`campusx_refund_agent`)
+## 3. Mini Project: Refund Agent (`_refund_agent`)
 
 A production-style SQLite-backed agent demonstrating **multi-step tool orchestration**, **`ToolContext`**, and **human-in-the-loop confirmation**.
 
@@ -102,9 +101,9 @@ A production-style SQLite-backed agent demonstrating **multi-step tool orchestra
 User Query
    │
    ▼
-[campusx_refund_agent]
+[_refund_agent]
    ├── identify_student(email, tool_context)     ──▶ stores student_email in state
-   ├── get_my_enrollments(tool_context)          ──▶ reads SQLite campusx.db
+   ├── get_my_enrollments(tool_context)          ──▶ reads SQLite .db
    ├── check_refund_eligibility(enrollment_id)   ──▶ 7-day window & <=20% completion
    ├── request_refund(enrollment_id, reason)     ──▶ confirmation + DB write
    ├── get_refund_policy()                       ──▶ static policy facts
