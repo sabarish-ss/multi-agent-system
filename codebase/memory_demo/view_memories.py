@@ -1,9 +1,10 @@
 """Prints every fact stored in your Memory Bank, grouped by user."""
+import os
 import agentplatform
 
-PROJECT = "adk-memory-project"
-LOCATION = "us-central1"
-MEMORY_BANK_ID = "8881425295005974528"
+PROJECT = os.environ["GOOGLE_CLOUD_PROJECT"]
+LOCATION = os.environ.get("GOOGLE_CLOUD_LOCATION", "us-central1")
+MEMORY_BANK_ID = os.environ["MEMORY_BANK_ID"]
 
 client = agentplatform.Client(project=PROJECT, location=LOCATION)
 memories = client.memory_banks.memories.list(

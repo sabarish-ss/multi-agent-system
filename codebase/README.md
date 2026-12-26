@@ -1,6 +1,6 @@
 # Google ADK Course
 
-Example agents built with Google's [Agent Development Kit (ADK)](https://google.github.io/adk-docs/) for the course course. The examples start with a single built-in tool and build up to MCP servers, sessions, state, memory, callbacks and streaming.
+Example agents built with Google's [Agent Development Kit (ADK)](https://google.github.io/adk-docs/) as a companion study lab. The examples start with a single built-in tool and build up to MCP servers, sessions, state, memory, callbacks and streaming.
 
 ## Examples
 
@@ -60,8 +60,8 @@ All agents use the `gemini-3.5-flash` model.
 Requires Python 3.11+. The MCP examples also need Node.js 18+ for `npx`.
 
 ```bash
-git clone https://github.com/course-official/google-adk-course.git
-cd google-adk-course
+git clone https://github.com/sabarish-ss/multi-agent-system.git
+cd multi-agent-system/codebase
 
 python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
@@ -74,7 +74,7 @@ pip install -r requirements.txt
 Each agent folder reads its own `.env` file. These files are not committed, so create one in each agent folder you want to run:
 
 ```env
-GOOGLE_GENAI_USE_ENTERPRISE=FALSE
+GOOGLE_GENAI_USE_VERTEXAI=FALSE
 GOOGLE_API_KEY=your-gemini-api-key
 ```
 
